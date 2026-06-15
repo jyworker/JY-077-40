@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: com.github.yildizmy.service.WalletServiceTest
+-------------------------------------------------------------------------------
+Tests run: 14, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 1.903 s <<< FAILURE! - in com.github.yildizmy.service.WalletServiceTest
+transferFunds_shouldTransferFundsBetweenWallets  Time elapsed: 0.038 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.github.yildizmy.domain.entity.User.getId()" because the return value of "com.github.yildizmy.domain.entity.Wallet.getUser()" is null
+	at com.github.yildizmy.service.WalletServiceTest.transferFunds_shouldTransferFundsBetweenWallets(WalletServiceTest.java:219)
+
+addFunds_shouldAddFundsToWallet  Time elapsed: 0.014 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.github.yildizmy.domain.entity.User.getId()" because the return value of "com.github.yildizmy.domain.entity.Wallet.getUser()" is null
+	at com.github.yildizmy.service.WalletServiceTest.addFunds_shouldAddFundsToWallet(WalletServiceTest.java:249)
+
+withdrawFunds_shouldWithdrawFundsFromWallet  Time elapsed: 0.005 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.github.yildizmy.domain.entity.User.getId()" because the return value of "com.github.yildizmy.domain.entity.Wallet.getUser()" is null
+	at com.github.yildizmy.service.WalletServiceTest.withdrawFunds_shouldWithdrawFundsFromWallet(WalletServiceTest.java:266)
+
+create_shouldCreateNewWallet  Time elapsed: 0.022 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.springframework.context.ApplicationEventPublisher.publishEvent(Object)" because "this.eventPublisher" is null
+	at com.github.yildizmy.service.WalletServiceTest.create_shouldCreateNewWallet(WalletServiceTest.java:187)
+

@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: com.github.yildizmy.service.AuthServiceTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.181 s <<< FAILURE! - in com.github.yildizmy.service.AuthServiceTest
+login_shouldReturnJwtResponse  Time elapsed: 0.01 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.springframework.context.ApplicationEventPublisher.publishEvent(Object)" because "this.eventPublisher" is null
+	at com.github.yildizmy.service.AuthServiceTest.login_shouldReturnJwtResponse(AuthServiceTest.java:79)
+
+signup_shouldCreateNewUser  Time elapsed: 0.003 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.springframework.context.ApplicationEventPublisher.publishEvent(Object)" because "this.eventPublisher" is null
+	at com.github.yildizmy.service.AuthServiceTest.signup_shouldCreateNewUser(AuthServiceTest.java:113)
+
